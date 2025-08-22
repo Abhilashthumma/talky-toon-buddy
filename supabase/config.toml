@@ -1,0 +1,10 @@
+project_id = "ujmcnhkylildprrfusft"
+
+[functions.text-to-speech]
+verify_jwt = false
+
+[functions.animate-avatar]
+verify_jwt = false
+
+[functions.check-animation-status]
+verify_jwt = false
